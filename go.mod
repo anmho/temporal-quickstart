@@ -1,11 +1,8 @@
 module github.com/anmho/temporal-quickstart
 
-go 1.23.4
+go 1.25.0
 
-require (
-	go.temporal.io/api v1.53.0
-	go.temporal.io/sdk v1.37.0
-)
+require go.temporal.io/sdk v1.37.0
 
 require (
 	github.com/davecgh/go-spew v1.1.1 // indirect
@@ -20,10 +17,11 @@ require (
 	github.com/robfig/cron v1.2.0 // indirect
 	github.com/stretchr/objx v0.5.2 // indirect
 	github.com/stretchr/testify v1.10.0 // indirect
-	golang.org/x/net v0.39.0 // indirect
-	golang.org/x/sync v0.13.0 // indirect
-	golang.org/x/sys v0.32.0 // indirect
-	golang.org/x/text v0.24.0 // indirect
+	go.temporal.io/api v1.53.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
+	golang.org/x/sync v0.20.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 	golang.org/x/time v0.3.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20240827150818-7e3bb234dfed // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20240827150818-7e3bb234dfed // indirect
